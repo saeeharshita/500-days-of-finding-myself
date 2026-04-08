@@ -65,7 +65,7 @@ function showRandom() {
 /* INITIAL LOAD */
 displayEntries();
 function checkPassword() {
-  const correctPassword = "ilovemyself"; // CHANGE THIS
+  const correctPassword = "namra06ta"; // CHANGE THIS
 
   const input = document.getElementById("password").value;
 
