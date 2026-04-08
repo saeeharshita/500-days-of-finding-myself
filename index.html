@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <h1 class="title">500 Days of Finding Myself</h1>
+  <meta charset="UTF-8">
+  <title>500 Days of Self Love</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="main-content" style="display:none;">
+<div id="login-screen">
+  <div class="login-box">
+    <h2>enter gently</h2>
+    <input type="password" id="password" placeholder="password">
+    <button onclick="checkPassword()">enter</button>
+  </div>
+</div>
+  <div class="container">
+
+    <h1 class="title">500 Days of Self Love</h1>
+    <p class="subtitle">becoming someone who stays.</p>
+
+    <!-- FORM -->
+    <div class="form">
+      <input type="date" id="date">
+
+      <textarea id="challenge" placeholder="What challenged you today?"></textarea>
+
+      <textarea id="overcome" placeholder="How did you handle it? (optional)"></textarea>
+
+      <textarea id="love" placeholder="What did you learn about love?"></textarea>
+
+      <textarea id="moment" placeholder="Something meaningful that happened"></textarea>
+
+      <textarea id="wish" placeholder="Something you wish someone told you today..."></textarea>
+
+      <button onclick="addEntry()">Save this day</button>
+    </div>
+
+    <!-- RANDOM BUTTON -->
+    <button class="random-btn" onclick="showRandom()">🎲 Read a random day</button>
+
+    <!-- ENTRIES -->
+    <div id="entries"></div>
+
+  </div>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
